@@ -1,8 +1,8 @@
-# Hola, soy Carlos Eduardo Gómez Torres 👋
+# Hola, soy Carlos Eduardo Gómez Torres 
 
-Estudiante de **9.º semestre de Ingeniería Informática** en el **TecNM – Instituto Tecnológico de Colima** (México), enfocado en **desarrollo Full Stack (Web y Móvil)**, bases de datos relacionales y soluciones prácticas en producción.
+Estudiante de **10.º semestre de Ingeniería Informática** en el **TecNM – Instituto Tecnológico de Colima** (México), enfocado en **desarrollo Full Stack (Web y Móvil)**, bases de datos relacionales y soluciones prácticas en producción.
 
-📍 Colima, México · 💼 Disponible para **Residencias Profesionales (Ene – Jun 2027)** · 📫 [LinkedIn](https://www.linkedin.com/in/carlos-eduardo-gomez-torres/) · [carlos.t.10@hotmail.com](mailto:carlos.t.10@hotmail.com)
+📍 Colima, México · 📫 [LinkedIn](https://www.linkedin.com/in/carlos-eduardo-gomez-torres/) · [carlos.t.10@hotmail.com](mailto:carlos.t.10@hotmail.com)
 
 ---
 
